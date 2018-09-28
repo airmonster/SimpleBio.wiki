@@ -25,9 +25,10 @@ _Calc_SimpleBIO(METCRO2D="/Data/LCW /CMAQ/mcip/201707D2/METCRO2D",_
 It should be noticed that IFINLINE and UPDSMK are optional, and when SMOKE was configured for inline plum raise then IFINLINE should be set as T, and if you don’t want SimpleBIO to change emissions in the emis3d file, you should set UPDSMK as F.  
 
 If SimpleBIO runs without error, you should see information as below.  
-![a modeling result of Chengdu in summer](https://github.com/airmonster/SimpleBio/blob/master/results.png?raw=true)
+![a modeling result of Chengdu in summer](https://github.com/airmonster/SimpleBio/blob/master/results.png?raw=true)  
+  
 And a report file in NetCDF format stored as BIOREP can be checked.  
- ![isop viewed by ncivew](https://github.com/airmonster/SimpleBio/blob/master/ncview.png?raw=true)
+ ![isop viewed by ncivew](https://github.com/airmonster/SimpleBio/blob/master/ncview.png?raw=true)  
 
 ## Citation:  
 _LU Chengwei, ZHOU Zihang, LIU Hefan, et al. Emission of biogenic volatile organic compounds in Sichuan Basin using a dynamic model [J]. Environmental Chemistry, 2018, 37(4):836-842._
